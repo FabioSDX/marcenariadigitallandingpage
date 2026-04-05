@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+Allow: /assets/
+Allow: /assets/catalogo de cores/
+Allow: /assets/fotos para site/
+Allow: /assets/images/
+
+# Evita que o Google indexe scripts internos e includes que não tem pagina visual
+Disallow: /includes/
+
+Sitemap: https://marcenariadigital.com.br/sitemap.xml
